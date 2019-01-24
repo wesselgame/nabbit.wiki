@@ -1,4 +1,4 @@
-[![Nabbit](./img/logo.png)](https://github.com/PassTheWessel/nabbit/wiki))
+[![Nabbit](./img/logo.png)](https://github.com/PassTheWessel/nabbit/wiki)
 
   * [Array](./Array)
   * [Ciphers](./Ciphers)
