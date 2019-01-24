@@ -10,7 +10,7 @@
 * `utils` (`Object`) - The object to globalize all nabbit's utility functions with
 * `consts` (`Object`) - The object to globalize all nabbit's constants with
 
-Globalize most of nabbit's functions, defaults to `true`, `String, `Array`, `Object`, `Number`, `process`, `process` and `undefined`.
+Globalize most of nabbit's functions, defaults to `true`, `String`, `Array`, `Object`, `Number`, `process`, `process` and `undefined`.
 ```js
 this.nab = {};
 globalize( true, this.nab, this.nab, this.nab, this.nab, this.nab, this.nab )
